@@ -1,0 +1,26 @@
+{
+  "name": "file_share",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "nodemon server/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aista12/File_share.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/aista12/File_share/issues"
+  },
+  "homepage": "https://github.com/aista12/File_share#readme",
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
